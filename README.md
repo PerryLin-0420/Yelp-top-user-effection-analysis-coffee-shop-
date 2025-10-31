@@ -51,7 +51,7 @@
 - 多元回歸 R² ≈ 0.636
 - Top User coef ≈ 0.363，Friend coef ≈ 0.515，皆 p < 0.001
 - 分水嶺能有效找出影響力最顯著的 Top User 百分比。
-
+- Tableau:"https://public.tableau.com/shared/GWW2M37KZ?:display_count=n&:origin=viz_share_link"
 ---
 
 ## 使用方法
